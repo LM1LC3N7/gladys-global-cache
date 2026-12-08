@@ -13,6 +13,7 @@ pairs).
 Its only runtime dependency is `@gladysassistant/integration-sdk` (Apache-2.0),
 installed from npm.
 
-Global Caché, iTach, Flex and Global Connect are trademarks of their owner,
-named only to say which devices the integration talks to. This project is not
-affiliated with Global Caché.
+Global Caché and its logo are trademarks of Global Caché, Inc.; iTach, Flex and
+Global Connect are trademarks of their owner, named only to say which devices the
+integration talks to. This integration is unofficial and is not affiliated with,
+endorsed or sponsored by Global Caché, Inc.

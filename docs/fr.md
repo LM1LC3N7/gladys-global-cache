@@ -125,3 +125,5 @@ chaque passerelle (au plus une fois toutes les 5 s).
   inaperçu. Les notifications TCP et UDP des passerelles ne sont pas utilisées.
 - Port série (IP2SL, Flex série) et commutateur HDMI non pris en charge.
 - L’API RESTful HTTP du Flex n’est pas utilisée : le Flex parle aussi l’API TCP unifiée.
+
+Global Caché et son logo sont des marques de Global Caché, Inc.. Cette intégration est non officielle, sans lien avec Global Caché, Inc. ni approuvée par Global Caché, Inc..

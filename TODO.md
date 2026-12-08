@@ -62,6 +62,7 @@
   reading is 5 s old. A local gateway has no quota: a restart reads at once (no date in `/data`).
 - `/data`: only the releases owed (address, module, port, date); read bounded (2 s, 64 KB, regular
   file, no link); unreadable is never overwritten (pulses refused), read again every 10 s.
+- 2026-12-08 — Logo: permitted; https://www.globalcache.com/ header logo (wp-content/uploads/2023/06/cropped-cropped-Horizontal-2-Color-Logo.png, copied as is to assets/logo.png); no terms/brand page on the site (only a privacy policy); holder read in the footer: © 2026 Global Caché, Inc.
 
 ## Later
 

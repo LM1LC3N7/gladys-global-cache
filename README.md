@@ -32,5 +32,6 @@ official "Global Caché Unified TCP API" manual 1.1.2, no third-party code, see
 
 ## License
 
-Apache-2.0, see [LICENSE](LICENSE). Global Caché, iTach, Flex and Global Connect are trademarks of their
-owner, used here only to say which devices the integration talks to.
+Apache-2.0, see [LICENSE](LICENSE). Global Caché and its logo are trademarks of Global Caché, Inc.; iTach, Flex and Global Connect
+are trademarks of their owner, used here only to say which devices the integration talks to. This
+integration is unofficial and is not affiliated with, endorsed or sponsored by Global Caché, Inc.

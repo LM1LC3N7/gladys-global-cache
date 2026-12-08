@@ -120,3 +120,5 @@ command, and the releases not confirmed yet. The "Test the gateways" button read
   and UDP notifications of the gateways are not used.
 - Serial port (IP2SL, Flex serial) and HDMI switch not supported.
 - The RESTful HTTP API of the Flex is not used: the Flex also speaks the Unified TCP API.
+
+Global Caché and its logo are trademarks of Global Caché, Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Global Caché, Inc..
